@@ -1,0 +1,7 @@
+# Backend
+backend/node_modules/
+backend/.env
+
+# Frontend
+auth-frontend/auth-app/node_modules/
+auth-frontend/auth-app/.env
